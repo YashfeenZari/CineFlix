@@ -1,0 +1,25 @@
+.app {
+  min-height: 100vh;
+  background: #141414;
+}
+
+.main {
+  padding-top: 0;
+  padding-bottom: 3rem;
+}
+
+.error-banner {
+  margin: 2rem 3%;
+  padding: 1rem 1.5rem;
+  background: rgba(229, 9, 20, 0.2);
+  border: 1px solid #e50914;
+  color: #e50914;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.empty-state {
+  margin: 2rem 3%;
+  color: #808080;
+  font-size: 1rem;
+}

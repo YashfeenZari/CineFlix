@@ -1,0 +1,34 @@
+.movie-row {
+  margin-bottom: 2.5rem;
+  padding: 0 3%;
+}
+
+.movie-row-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #e5e5e5;
+  margin: 0 0 0.75rem;
+  padding-left: 0.25rem;
+}
+
+.movie-row-slider {
+  overflow: hidden;
+}
+
+.movie-row-list {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 0.5rem 0;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.movie-row-list::-webkit-scrollbar {
+  display: none;
+}
+
+.movie-row-list > * {
+  flex-shrink: 0;
+}
